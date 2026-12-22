@@ -1,0 +1,23 @@
+:root {
+    --main-bg: #2a3f50;
+    --urgent: #f75c4c;
+    --high: #ffa841;
+    --middle: #fddc43;
+    --low: #1abc9c;
+
+
+    --education: #59abe3;
+    --hobby: #b470d0;
+    --sport: #e16c65;
+    --other: #00d4d9;
+
+    --text: #8ca4b7;
+    --subtitle-text: #cdcdcd;
+
+
+
+    --primary-color: #42b983;
+    --secondary-color: #35495e;
+    --text-color: #333333;
+    --bg-color: #ffffff;
+}
